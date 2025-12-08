@@ -76,7 +76,14 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-20 items-center">
                 <div class="flex items-center">
-                    <i data-lucide="sprout" class="h-8 w-8 text-sage-700 mr-2"></i>
+                    <!-- Logo Image with Fallback -->
+                    <!-- Note: The onerror script is purely for the preview. It switches to a placeholder if your local file isn't found. -->
+                    <img 
+                        src="1000032657.jpg" 
+                        onerror="this.src='https://ui-avatars.com/api/?name=Elder+Berry&background=a3c9a3&color=fff&rounded=true&size=128'" 
+                        alt="Elderberry Logo" 
+                        class="h-12 w-12 mr-3 rounded-full object-cover shadow-sm"
+                    >
                     <span class="font-serif text-2xl font-bold text-earth-800 tracking-tight">Elderberry</span>
                 </div>
                 <div class="hidden md:flex space-x-8">
@@ -86,7 +93,7 @@
                 </div>
                 <!-- Mobile menu button -->
                 <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-btn" class="text-earth-600 hover:text-earth-900 focus:outline-none p-2">
+                    <button id="mobile-menu-btn" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="text-earth-600 hover:text-earth-900 focus:outline-none p-2">
                         <i data-lucide="menu" class="h-6 w-6"></i>
                     </button>
                 </div>
@@ -132,7 +139,7 @@
                 <p class="mt-4 text-earth-600 text-lg">
                     Feeding should be pain-free. If it hurts, it is a sign to stop and reset.
                 </p>
-                            </div>
+            </div>
 
             <!-- Pre-feed check -->
             <div class="bg-earth-50 rounded-2xl p-8 mb-12 border border-earth-100 shadow-sm">
@@ -195,6 +202,7 @@
                             <p class="text-sm text-sage-800 italic">
                                 "You want an asymmetric latch: more areola visible above the top lip than below the bottom lip."
                             </p>
+                            <a href="https://www.unicef.org.uk/babyfriendly/baby-friendly-resources/breastfeeding-resources/positioning-and-attachment-video/" target="_blank" class="text-xs text-sage-600 underline mt-2 block">Source: UNICEF Baby Friendly Initiative</a>
                         </div>
                     </div>
                 </div>
@@ -234,47 +242,59 @@
             
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Video 1 -->
-                <div class="bg-white rounded-xl overflow-hidden shadow-sm">
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm flex flex-col h-full">
                     <div class="aspect-video bg-earth-300 flex items-center justify-center relative group cursor-pointer">
                         <div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
                         <div class="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                             <i data-lucide="play" class="h-6 w-6 text-earth-600 ml-1"></i>
                         </div>
                     </div>
-                    <div class="p-6">
+                    <div class="p-6 flex-1 flex flex-col">
                         <h3 class="font-bold text-lg text-earth-800 mb-2">Deep Latch Technique</h3>
-                        <p class="text-earth-600 text-sm mb-4">Visualising how the nipple reaches the soft palate. Courtesy of Global Health Media.</p>
-                        <span class="text-xs font-bold text-sage-700 bg-sage-100 px-2 py-1 rounded">Placeholder</span>
+                        <p class="text-earth-600 text-sm mb-4 flex-1">Visualising how the nipple reaches the soft palate.</p>
+                        <div class="mt-auto">
+                            <a href="https://globalhealthmedia.org/videos/breastfeeding-attachment/" target="_blank" class="text-sage-600 text-xs hover:underline flex items-center gap-1">
+                                <i data-lucide="external-link" class="h-3 w-3"></i> View at Global Health Media
+                            </a>
+                        </div>
                     </div>
                 </div>
 
                 <!-- Video 2 -->
-                <div class="bg-white rounded-xl overflow-hidden shadow-sm">
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm flex flex-col h-full">
                     <div class="aspect-video bg-earth-300 flex items-center justify-center relative group cursor-pointer">
                         <div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
                         <div class="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                             <i data-lucide="play" class="h-6 w-6 text-earth-600 ml-1"></i>
                         </div>
                     </div>
-                    <div class="p-6">
+                    <div class="p-6 flex-1 flex flex-col">
                         <h3 class="font-bold text-lg text-earth-800 mb-2">The "Flipple" Technique</h3>
-                        <p class="text-earth-600 text-sm mb-4">An exaggerated latch technique for deeper attachment. Helpful for sore nipples.</p>
-                        <span class="text-xs font-bold text-sage-700 bg-sage-100 px-2 py-1 rounded">Placeholder</span>
+                        <p class="text-earth-600 text-sm mb-4 flex-1">An exaggerated latch technique for deeper attachment. Helpful for sore nipples.</p>
+                        <div class="mt-auto">
+                            <a href="https://www.youtube.com/watch?v=deKp66zC7SQ" target="_blank" class="text-sage-600 text-xs hover:underline flex items-center gap-1">
+                                <i data-lucide="external-link" class="h-3 w-3"></i> Watch Demonstration
+                            </a>
+                        </div>
                     </div>
                 </div>
 
                 <!-- Video 3 -->
-                <div class="bg-white rounded-xl overflow-hidden shadow-sm">
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm flex flex-col h-full">
                     <div class="aspect-video bg-earth-300 flex items-center justify-center relative group cursor-pointer">
                         <div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
                         <div class="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                             <i data-lucide="play" class="h-6 w-6 text-earth-600 ml-1"></i>
                         </div>
                     </div>
-                    <div class="p-6">
+                    <div class="p-6 flex-1 flex flex-col">
                         <h3 class="font-bold text-lg text-earth-800 mb-2">Reverse Pressure Softening</h3>
-                        <p class="text-earth-600 text-sm mb-4">How to manage engorgement to help baby latch on a very full breast.</p>
-                        <span class="text-xs font-bold text-sage-700 bg-sage-100 px-2 py-1 rounded">Placeholder</span>
+                        <p class="text-earth-600 text-sm mb-4 flex-1">How to manage engorgement to help baby latch on a very full breast.</p>
+                         <div class="mt-auto">
+                            <a href="https://kellymom.com/bf/concerns/mother/rev_pressure_soft_cotterman/" target="_blank" class="text-sage-600 text-xs hover:underline flex items-center gap-1">
+                                <i data-lucide="external-link" class="h-3 w-3"></i> Read Cotterman Method
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -297,6 +317,9 @@
                     </summary>
                     <div class="px-6 pb-6 text-earth-600 leading-relaxed">
                         Watch the baby, not the clock. Feed when your baby shows early cues: rooting, tongue darting, or hand sucking. Crying is a late sign of hunger. Feeding responsively builds supply and comfort.
+                        <div class="mt-3 text-sm">
+                            <a href="https://www.unicef.org.uk/babyfriendly/baby-friendly-resources/breastfeeding-resources/responsive-feeding-infosheet/" target="_blank" class="text-sage-600 underline">Read more on Responsive Feeding (UNICEF)</a>
+                        </div>
                     </div>
                 </details>
 
@@ -323,93 +346,100 @@
                     </summary>
                     <div class="px-6 pb-6 text-earth-600 leading-relaxed">
                         At the end of a feed, the nipple should look round, not flattened or lipstick-shaped. If you have damage, express a drop of breastmilk and coat the nipple after feeds—it has healing properties. Keep nipples dry and airy between feeds.
+                        <div class="mt-3 text-sm">
+                            <a href="https://www.laleche.org.uk/nipple-pain/" target="_blank" class="text-sage-600 underline">Further reading on Nipple Pain (LLLI)</a>
+                        </div>
                     </div>
                 </details>
             </div>
         </div>
     </section>
 
-    <!-- Services Overview -->
+    <!-- Services Overview (Completed) -->
     <section id="antenatal" class="py-20 bg-earth-800 text-earth-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid md:grid-cols-2 gap-12 items-center">
                 <div>
                     <h2 class="text-3xl font-serif font-bold mb-6">Holistic Care</h2>
                     <p class="mb-6 text-earth-200 leading-relaxed">
-                        Beyond the mechanics of feeding, Elderberry offers a space to process the transition to parenthood.
+                        Our antenatal sessions empower parents with knowledge about physiology and informed choice. We cover everything from the biology of birth to the first 48 hours with your newborn.
                     </p>
-                    <ul class="space-y-4">
+                    <ul class="space-y-4 mb-8">
                         <li class="flex items-start">
-                            <i data-lucide="check-circle" class="h-6 w-6 text-sage-500 mr-3 mt-1"></i>
-                            <div>
-                                <strong class="block text-white">Antenatal Education</strong>
-                                <span class="text-earth-300 text-sm">Understanding physiology before birth to build confidence.</span>
-                            </div>
+                            <i data-lucide="check-circle" class="h-6 w-6 text-sage-300 mr-3 mt-1"></i>
+                            <span>Birth physiology & pain management</span>
                         </li>
                         <li class="flex items-start">
-                            <i data-lucide="check-circle" class="h-6 w-6 text-sage-500 mr-3 mt-1"></i>
-                            <div>
-                                <strong class="block text-white">Debriefing Birth Experiences</strong>
-                                <span class="text-earth-300 text-sm">A safe space to discuss your birth story and how it impacts your feeding journey.</span>
-                            </div>
+                            <i data-lucide="check-circle" class="h-6 w-6 text-sage-300 mr-3 mt-1"></i>
+                            <span>Infant feeding & sleep biology</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="check-circle" class="h-6 w-6 text-sage-300 mr-3 mt-1"></i>
+                            <span>Postnatal recovery planning</span>
                         </li>
                     </ul>
+                    <a href="#contact" class="inline-block bg-sage-500 text-white px-8 py-3 rounded-full font-medium hover:bg-sage-600 transition-colors">
+                        Book a Session
+                    </a>
                 </div>
                 <div class="bg-earth-700 p-8 rounded-2xl border border-earth-600">
-                    <h3 class="font-serif text-xl font-bold mb-4">Why Debriefing Matters</h3>
-                    <p class="text-earth-200 italic mb-4">
-                        "Birth and breastfeeding are intrinsically linked. How we birth matters to how we feed."
+                    <h3 class="text-xl font-bold mb-4">Postnatal Debriefing</h3>
+                    <p class="text-earth-200 mb-6 text-sm">
+                        Processing your birth story is a vital part of the transition to parenthood. We offer a safe, listening space to explore your experience without judgment.
                     </p>
-                    <p class="text-earth-300 text-sm">
-                        Inspired by the works of <em>The Midwife's Cauldron</em>, we acknowledge that interventions during labour can affect a baby's feeding behaviours. Understanding this can help release guilt and find solutions.
-                    </p>
+                     <div class="bg-earth-800 p-4 rounded-lg">
+                        <p class="italic text-earth-300 text-sm">"Understanding my journey helped me bond better with my baby."</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- References & Footer -->
     <footer class="bg-earth-900 text-earth-400 py-12 border-t border-earth-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-2 gap-8 mb-8">
+            <div class="grid md:grid-cols-3 gap-8">
                 <div>
-                    <span class="font-serif text-2xl font-bold text-earth-200 tracking-tight block mb-4">Elderberry</span>
-                    <p class="text-sm max-w-xs">
-                        Supporting families with evidence-based lactation and birth education.
-                    </p>
+                    <div class="flex items-center mb-4">
+                        <!-- Footer Logo Image with Fallback -->
+                         <img 
+                            src="1000032657.jpg" 
+                            onerror="this.src='https://ui-avatars.com/api/?name=Elder+Berry&background=a3c9a3&color=fff&rounded=true'" 
+                            alt="Elderberry Logo" 
+                            class="h-8 w-8 mr-2 rounded-full object-cover grayscale opacity-70"
+                         >
+                        <span class="font-serif text-xl font-bold text-earth-200">Elderberry</span>
+                    </div>
+                    <p class="text-sm">Supporting families through the transition to parenthood with evidence-based care.</p>
                 </div>
-                <div class="text-sm">
-                    <h4 class="font-bold text-earth-200 mb-4">Sources & Acknowledgements</h4>
-                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                        <li><a href="https://www.nhs.uk/conditions/baby/breastfeeding-and-bottle-feeding/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">The NHS Website</a></li>
-                        <li><a href="https://globalhealthmedia.org/videos/breastfeeding/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">Global Health Media Project</a></li>
-                        <li><a href="https://www.instagram.com/olivia_lactation_consultant/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">@olivia_lactation_consultant</a></li>
-                        <li><a href="https://www.instagram.com/KatieJamesLactation/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">@KatieJamesLactation</a></li>
-                        <li><a href="https://themidwivescauldron.buzzsprout.com/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">The Midwife's Cauldron Podcast</a></li>
-                        <li><a href="https://www.breastfeedingnetwork.org.uk/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">Breastfeeding Network UK</a></li>
-                        <li><a href="https://laleche.org.uk/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">La Leche League GB</a></li>
-                        <li><a href="https://www.bfmed.org/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">Academy of Breastfeeding Medicine</a></li>
+                <div>
+                    <h4 class="font-bold text-earth-200 mb-4">Trusted Resources</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="https://www.unicef.org.uk/babyfriendly/" target="_blank" class="hover:text-sage-300">UNICEF Baby Friendly Initiative</a></li>
+                        <li><a href="https://www.laleche.org.uk/" target="_blank" class="hover:text-sage-300">La Leche League International</a></li>
+                        <li><a href="https://globalhealthmedia.org/" target="_blank" class="hover:text-sage-300">Global Health Media</a></li>
+                        <li><a href="https://kellymom.com/" target="_blank" class="hover:text-sage-300">KellyMom</a></li>
                     </ul>
                 </div>
+                <div>
+                    <h4 class="font-bold text-earth-200 mb-4">Contact</h4>
+                    <p class="text-sm mb-2">hello@elderberrysupport.com</p>
+                    <div class="flex space-x-4 mt-4">
+                        <i data-lucide="instagram" class="h-5 w-5 cursor-pointer hover:text-earth-200"></i>
+                        <i data-lucide="facebook" class="h-5 w-5 cursor-pointer hover:text-earth-200"></i>
+                        <i data-lucide="mail" class="h-5 w-5 cursor-pointer hover:text-earth-200"></i>
+                    </div>
+                </div>
             </div>
-            <div class="pt-8 border-t border-earth-800 text-xs text-center">
-                <p>&copy; 2024 Elderberry Education. All rights reserved.</p>
-                <p class="mt-2 text-earth-500">Disclaimer: This website provides information for educational purposes only. It does not replace medical advice. If you are concerned about your baby's health, please contact your GP or midwife.</p>
+            <div class="mt-8 pt-8 border-t border-earth-800 text-center text-xs">
+                &copy; 2024 Elderberry Antenatal Support. All rights reserved.
             </div>
         </div>
     </footer>
 
     <script>
-        // Initialize Lucide Icons
+        // Initialize Lucide icons
         lucide.createIcons();
-
-        // Mobile Menu Toggle
-        const btn = document.getElementById('mobile-menu-btn');
-        const menu = document.getElementById('mobile-menu');
-
-        btn.addEventListener('click', () => {
-            menu.classList.toggle('hidden');
-        });
     </script>
 </body>
 </html>
