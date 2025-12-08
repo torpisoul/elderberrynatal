@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elderberry | Antenatal & Postnatal Support</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        earth: {
+                            50: '#fdfbf7', // Cream background
+                            100: '#f3ece4',
+                            200: '#e0d0c0',
+                            300: '#cbb096', // Sand
+                            400: '#a67c52', // Terracotta muted
+                            500: '#8b6b4e',
+                            600: '#6d5239', // Dark Wood
+                            700: '#5a4231',
+                            800: '#4a362a',
+                            900: '#3d2d24',
+                        },
+                        sage: {
+                            100: '#eaf2ea',
+                            300: '#a3c9a3',
+                            500: '#6b8e6b', // Muted Green
+                            700: '#4a634a', // Dark Green text
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Merriweather', 'serif'],
+                        sans: ['Nunito Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fdfbf7;
+            color: #3d2d24;
+        }
+        .hero-pattern {
+            background-image: radial-gradient(#a3c9a3 1px, transparent 1px);
+            background-size: 24px 24px;
+            opacity: 0.15;
+        }
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar for earthy feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fdfbf7; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbb096; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a67c52; 
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-earth-200 selection:text-earth-900 smooth-scroll">
+
+    <!-- Navigation -->
+    <nav class="bg-earth-50/90 backdrop-blur-sm fixed w-full z-50 border-b border-earth-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <i data-lucide="sprout" class="h-8 w-8 text-sage-700 mr-2"></i>
+                    <span class="font-serif text-2xl font-bold text-earth-800 tracking-tight">Elderberry</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#antenatal" class="text-earth-600 hover:text-sage-700 font-medium transition-colors">Antenatal Education</a>
+                    <a href="#latch-guide" class="text-earth-600 hover:text-sage-700 font-medium transition-colors">Feeding Support</a>
+                    <a href="#debriefing" class="text-earth-600 hover:text-sage-700 font-medium transition-colors">Debriefing</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-earth-600 hover:text-earth-900 focus:outline-none p-2">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-earth-100 border-t border-earth-200">
+            <a href="#antenatal" class="block px-4 py-3 text-earth-700 hover:bg-earth-200">Antenatal Education</a>
+            <a href="#latch-guide" class="block px-4 py-3 text-earth-700 hover:bg-earth-200">Feeding Support</a>
+            <a href="#debriefing" class="block px-4 py-3 text-earth-700 hover:bg-earth-200">Debriefing</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+        <div class="absolute inset-0 hero-pattern z-0"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-sage-100 text-sage-700 text-sm font-semibold mb-6 tracking-wide uppercase">Support for New Parents</span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-earth-900 mb-6 leading-tight">
+                Nourishing your journey through <br class="hidden md:block" /> parenthood.
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-earth-600 leading-relaxed">
+                Evidence-based guidance on responsive feeding, antenatal education, and birth debriefing. 
+                Rooted in comfort, connection, and biology.
+            </p>
+            <div class="mt-10 flex justify-center gap-4">
+                <a href="#latch-guide" class="bg-sage-700 text-white px-8 py-3 rounded-full font-medium hover:bg-sage-500 transition-colors shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all">
+                    View Latch Guide
+                </a>
+                <a href="#videos" class="bg-earth-200 text-earth-800 px-8 py-3 rounded-full font-medium hover:bg-earth-300 transition-colors">
+                    Watch Videos
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Latch Guide Section -->
+    <section id="latch-guide" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold text-earth-800 mb-4">The Art of the Latch</h2>
+                <div class="w-24 h-1 bg-sage-300 mx-auto rounded-full"></div>
+                <p class="mt-4 text-earth-600 text-lg">
+                    Feeding should be pain-free. If it hurts, it is a sign to stop and reset.
+                </p>
+                            </div>
+
+            <!-- Pre-feed check -->
+            <div class="bg-earth-50 rounded-2xl p-8 mb-12 border border-earth-100 shadow-sm">
+                <h3 class="text-xl font-serif font-semibold text-earth-800 mb-4 flex items-center">
+                    <i data-lucide="heart" class="text-sage-500 mr-2 h-5 w-5"></i>
+                    Before You Begin: Comfort & Oxytocin
+                </h3>
+                <p class="text-earth-600 mb-4">
+                    Oxytocin is essential for milk flow. Stress inhibits this hormone. Take a moment to breathe. 
+                    If you are tense, try skin-to-skin contact or a gentle back massage before attempting to latch.
+                </p>
+                <div class="grid md:grid-cols-2 gap-4 mt-6">
+                    <div class="bg-white p-4 rounded-lg border border-earth-100">
+                        <strong class="block text-sage-700 mb-1">Parent's Position</strong>
+                        <p class="text-sm text-earth-600">Relax your shoulders. Use pillows for support, not to prop the baby. Use a footstool if sitting to keep your lap flat.</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg border border-earth-100">
+                        <strong class="block text-sage-700 mb-1">Baby's Alignment</strong>
+                        <p class="text-sm text-earth-600">Head and body in a straight line. No twisted necks. Tummy to parent (chest to chest).</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step by Step -->
+            <div class="space-y-12">
+                <!-- Step 1 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start">
+                    <div class="flex-shrink-0 bg-earth-200 rounded-full w-12 h-12 flex items-center justify-center text-earth-800 font-bold font-serif text-xl">1</div>
+                    <div>
+                        <h4 class="text-xl font-bold text-earth-800 mb-2">Nose to Nipple</h4>
+                        <p class="text-earth-600 leading-relaxed">
+                            Support your baby's neck and shoulders (avoid holding the back of the head so they can tilt it back). 
+                            Position their nose level with your nipple. This encourages the "sniffing position", naturally tilting the head back.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start">
+                    <div class="flex-shrink-0 bg-earth-200 rounded-full w-12 h-12 flex items-center justify-center text-earth-800 font-bold font-serif text-xl">2</div>
+                    <div>
+                        <h4 class="text-xl font-bold text-earth-800 mb-2">The Wide Gape</h4>
+                        <p class="text-earth-600 leading-relaxed">
+                            Run your nipple gently against their top lip. Wait for a wide, open mouth—like a yawn. 
+                            Patience is key here. Do not rush a small mouth onto the breast.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start">
+                    <div class="flex-shrink-0 bg-earth-200 rounded-full w-12 h-12 flex items-center justify-center text-earth-800 font-bold font-serif text-xl">3</div>
+                    <div>
+                        <h4 class="text-xl font-bold text-earth-800 mb-2">Chin Leads the Way</h4>
+                        <p class="text-earth-600 leading-relaxed">
+                            As the mouth opens wide, bring the baby swiftly to the breast (not the breast to the baby). 
+                            The <strong>chin should touch the breast first</strong>. This ensures the nipple lands deep in the mouth against the soft palate, not the hard ridge.
+                        </p>
+                        <div class="mt-4 bg-sage-50 p-4 rounded-lg border-l-4 border-sage-500">
+                            <p class="text-sm text-sage-800 italic">
+                                "You want an asymmetric latch: more areola visible above the top lip than below the bottom lip."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Signs of Success -->
+            <div class="mt-16">
+                <h3 class="text-2xl font-serif font-bold text-earth-800 mb-6 text-center">Is the Latch Effective?</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Card 1 -->
+                    <div class="bg-earth-50 p-6 rounded-xl border border-earth-100 hover:shadow-md transition-shadow">
+                        <div class="text-sage-500 mb-3"><i data-lucide="smile" class="h-8 w-8"></i></div>
+                        <h4 class="font-bold text-earth-800 mb-2">Comfort</h4>
+                        <p class="text-sm text-earth-600">It should be pain-free after the first few seconds. If it hurts, break the seal gently with a finger and try again.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="bg-earth-50 p-6 rounded-xl border border-earth-100 hover:shadow-md transition-shadow">
+                        <div class="text-sage-500 mb-3"><i data-lucide="eye" class="h-8 w-8"></i></div>
+                        <h4 class="font-bold text-earth-800 mb-2">Visual Signs</h4>
+                        <p class="text-sm text-earth-600">Cheeks should be full and rounded (not dimpling). Lips flanged outwards like a fish.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="bg-earth-50 p-6 rounded-xl border border-earth-100 hover:shadow-md transition-shadow">
+                        <div class="text-sage-500 mb-3"><i data-lucide="ear" class="h-8 w-8"></i></div>
+                        <h4 class="font-bold text-earth-800 mb-2">Listen</h4>
+                        <p class="text-sm text-earth-600">Listen for rhythmic sucking followed by a swallow. There should be pauses.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Placeholder Section -->
+    <section id="videos" class="py-20 bg-earth-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-serif font-bold text-earth-800 mb-12 text-center">Instructional Videos</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Video 1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm">
+                    <div class="aspect-video bg-earth-300 flex items-center justify-center relative group cursor-pointer">
+                        <div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+                        <div class="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                            <i data-lucide="play" class="h-6 w-6 text-earth-600 ml-1"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg text-earth-800 mb-2">Deep Latch Technique</h3>
+                        <p class="text-earth-600 text-sm mb-4">Visualising how the nipple reaches the soft palate. Courtesy of Global Health Media.</p>
+                        <span class="text-xs font-bold text-sage-700 bg-sage-100 px-2 py-1 rounded">Placeholder</span>
+                    </div>
+                </div>
+
+                <!-- Video 2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm">
+                    <div class="aspect-video bg-earth-300 flex items-center justify-center relative group cursor-pointer">
+                        <div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+                        <div class="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                            <i data-lucide="play" class="h-6 w-6 text-earth-600 ml-1"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg text-earth-800 mb-2">The "Flipple" Technique</h3>
+                        <p class="text-earth-600 text-sm mb-4">An exaggerated latch technique for deeper attachment. Helpful for sore nipples.</p>
+                        <span class="text-xs font-bold text-sage-700 bg-sage-100 px-2 py-1 rounded">Placeholder</span>
+                    </div>
+                </div>
+
+                <!-- Video 3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm">
+                    <div class="aspect-video bg-earth-300 flex items-center justify-center relative group cursor-pointer">
+                        <div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+                        <div class="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                            <i data-lucide="play" class="h-6 w-6 text-earth-600 ml-1"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg text-earth-800 mb-2">Reverse Pressure Softening</h3>
+                        <p class="text-earth-600 text-sm mb-4">How to manage engorgement to help baby latch on a very full breast.</p>
+                        <span class="text-xs font-bold text-sage-700 bg-sage-100 px-2 py-1 rounded">Placeholder</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Tips / Accordion -->
+    <section id="tips" class="py-20 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-serif font-bold text-earth-800 mb-8 text-center">Instructional Tips & Support</h2>
+            
+            <div class="space-y-4">
+                <!-- Tip 1 -->
+                <details class="group bg-earth-50 rounded-lg border border-earth-100">
+                    <summary class="flex justify-between items-center cursor-pointer p-6 font-medium text-earth-800">
+                        <span>Responsive Feeding vs Scheduled Feeding</span>
+                        <span class="transition group-open:rotate-180">
+                            <i data-lucide="chevron-down" class="h-5 w-5 text-sage-500"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-earth-600 leading-relaxed">
+                        Watch the baby, not the clock. Feed when your baby shows early cues: rooting, tongue darting, or hand sucking. Crying is a late sign of hunger. Feeding responsively builds supply and comfort.
+                    </div>
+                </details>
+
+                <!-- Tip 2 -->
+                <details class="group bg-earth-50 rounded-lg border border-earth-100">
+                    <summary class="flex justify-between items-center cursor-pointer p-6 font-medium text-earth-800">
+                        <span>Dealing with Engorgement</span>
+                        <span class="transition group-open:rotate-180">
+                            <i data-lucide="chevron-down" class="h-5 w-5 text-sage-500"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-earth-600 leading-relaxed">
+                        If the areola is hard and tight, the baby cannot get a deep latch. Use "Reverse Pressure Softening": press your fingertips in a ring around the nipple towards the chest wall for 50 seconds to push fluid back and soften the tissue before latching.
+                    </div>
+                </details>
+
+                <!-- Tip 3 -->
+                <details class="group bg-earth-50 rounded-lg border border-earth-100">
+                    <summary class="flex justify-between items-center cursor-pointer p-6 font-medium text-earth-800">
+                        <span>Nipple Care</span>
+                        <span class="transition group-open:rotate-180">
+                            <i data-lucide="chevron-down" class="h-5 w-5 text-sage-500"></i>
+                        </span>
+                    </summary>
+                    <div class="px-6 pb-6 text-earth-600 leading-relaxed">
+                        At the end of a feed, the nipple should look round, not flattened or lipstick-shaped. If you have damage, express a drop of breastmilk and coat the nipple after feeds—it has healing properties. Keep nipples dry and airy between feeds.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section id="antenatal" class="py-20 bg-earth-800 text-earth-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-serif font-bold mb-6">Holistic Care</h2>
+                    <p class="mb-6 text-earth-200 leading-relaxed">
+                        Beyond the mechanics of feeding, Elderberry offers a space to process the transition to parenthood.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i data-lucide="check-circle" class="h-6 w-6 text-sage-500 mr-3 mt-1"></i>
+                            <div>
+                                <strong class="block text-white">Antenatal Education</strong>
+                                <span class="text-earth-300 text-sm">Understanding physiology before birth to build confidence.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="check-circle" class="h-6 w-6 text-sage-500 mr-3 mt-1"></i>
+                            <div>
+                                <strong class="block text-white">Debriefing Birth Experiences</strong>
+                                <span class="text-earth-300 text-sm">A safe space to discuss your birth story and how it impacts your feeding journey.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-earth-700 p-8 rounded-2xl border border-earth-600">
+                    <h3 class="font-serif text-xl font-bold mb-4">Why Debriefing Matters</h3>
+                    <p class="text-earth-200 italic mb-4">
+                        "Birth and breastfeeding are intrinsically linked. How we birth matters to how we feed."
+                    </p>
+                    <p class="text-earth-300 text-sm">
+                        Inspired by the works of <em>The Midwife's Cauldron</em>, we acknowledge that interventions during labour can affect a baby's feeding behaviours. Understanding this can help release guilt and find solutions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-earth-900 text-earth-400 py-12 border-t border-earth-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div>
+                    <span class="font-serif text-2xl font-bold text-earth-200 tracking-tight block mb-4">Elderberry</span>
+                    <p class="text-sm max-w-xs">
+                        Supporting families with evidence-based lactation and birth education.
+                    </p>
+                </div>
+                <div class="text-sm">
+                    <h4 class="font-bold text-earth-200 mb-4">Sources & Acknowledgements</h4>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <li><a href="https://www.nhs.uk/conditions/baby/breastfeeding-and-bottle-feeding/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">The NHS Website</a></li>
+                        <li><a href="https://globalhealthmedia.org/videos/breastfeeding/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">Global Health Media Project</a></li>
+                        <li><a href="https://www.instagram.com/olivia_lactation_consultant/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">@olivia_lactation_consultant</a></li>
+                        <li><a href="https://www.instagram.com/KatieJamesLactation/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">@KatieJamesLactation</a></li>
+                        <li><a href="https://themidwivescauldron.buzzsprout.com/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">The Midwife's Cauldron Podcast</a></li>
+                        <li><a href="https://www.breastfeedingnetwork.org.uk/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">Breastfeeding Network UK</a></li>
+                        <li><a href="https://laleche.org.uk/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">La Leche League GB</a></li>
+                        <li><a href="https://www.bfmed.org/" target="_blank" class="hover:text-sage-300 transition-colors underline decoration-earth-700 underline-offset-2">Academy of Breastfeeding Medicine</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-earth-800 text-xs text-center">
+                <p>&copy; 2024 Elderberry Education. All rights reserved.</p>
+                <p class="mt-2 text-earth-500">Disclaimer: This website provides information for educational purposes only. It does not replace medical advice. If you are concerned about your baby's health, please contact your GP or midwife.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
