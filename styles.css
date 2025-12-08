@@ -1,0 +1,32 @@
+body {
+    background-color: #fdfbf7;
+    color: #3d2d24;
+}
+
+.hero-pattern {
+    background-image: radial-gradient(#a3c9a3 1px, transparent 1px);
+    background-size: 24px 24px;
+    opacity: 0.15;
+}
+
+.smooth-scroll {
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for earthy feel */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #fdfbf7;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbb096;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a67c52;
+}
